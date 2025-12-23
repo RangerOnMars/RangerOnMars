@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-#### I'm Hao Gu, an undergraduate from Shenyang Aerospace University.
+#### I'm Hao Gu.
 
 - 🔭 I’m currently working on: Deep Learning, SLAM
 - 💻 I'm currently working for / worked for: TUP Robotics Lab(Vision Crew Leader/Member), Finnox Innovation(Algorithm Developer)
