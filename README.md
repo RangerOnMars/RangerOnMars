@@ -2,30 +2,30 @@
 
 #### I'm Hao Gu.
 
-- 🔭 I’m currently working on: Deep Learning, SLAM
-- 💻 I'm currently working for / worked for: TUP Robotics Lab(Vision Crew Leader/Member), Finnox Innovation(Algorithm Developer)
-- 🦾 My main programming languages are: C++, Python
-- 📫 How to reach me:  You may contact me through: Email: guhao0521@gmail.com, QQ: 1376072616   
+I am the Chief Technology Officer (CTO) and Lead Developer at **Finnox Innovation**, based in Shenzhen, China, where I lead the research and development of multimodal AI systems for human emotion understanding.
 
+My research interests lie at the intersection of multimodal learning, affective computing, and human-centered artificial intelligence.
 
-<div align="center">
-    <img height="150em" src="https://github-readme-stats.vercel.app/api?username=RangerOnMars&count_private=true&show_icons=true" />
-    &nbsp; <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RangerOnMars&hide=CSS&layout=compact" />
-    &nbsp; <a href="https://github.com/tup-robomaster/TUP-InfantryVision-2022"><img width="370cm" src="https://gh-card.dev/repos/tup-robomaster/TUP-InfantryVision-2022.svg"></a>
-    &nbsp; <a href="https://github.com/tup-robomaster/TUP-NN-Train-2"><img width="350cm"src="https://gh-card.dev/repos/tup-robomaster/TUP-NN-Train-2.svg"></a>
-</div>
+- 🔭 **Current Research:** Multimodal Large Language Models, Emotion Understanding, and Affective Computing
+- 🌱 **Other Interests:** Computer Vision, Audio-Visual Learning, Physiological Signal Processing, and SLAM
+- 💻 **Programming Languages:** C++, Python
+- 📫 **Email:** [guhao0521@gmail.com](mailto:guhao0521@gmail.com)
+- 💬 **QQ:** 1376072616
 
-<!--
-**RangerOnMars/RangerOnMars** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Experience
 
-Here are some ideas to get you started:
+- **Finnox Innovation** — CTO & Lead Developer
+  - Multimodal large language models and emotion reasoning
+  - Affective computing and human-computer interaction
+  - Contactless physiological sensing using FMCW radar
+  - Efficient deep learning and edge AI deployment
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **TUP Robotics Lab** — Vision Team Leader / Member (2021–2023)
+  - Real-time object detection and motion prediction
+  - LiDAR-inertial odometry and autonomous navigation
+  - Embedded neural network optimization
+
+### Education
+
+- **Shenyang Aerospace University** (2020–2024)
+  - B.Eng. in Automation, School of Automation
