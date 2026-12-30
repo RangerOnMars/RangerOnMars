@@ -2,7 +2,7 @@
 
 #### I'm Hao Gu.
 
-I am the Chief Technology Officer (CTO) and Lead Developer at **Finnox Innovation**, based in Shenzhen, China, where I lead the research and development of multimodal AI systems for human emotion understanding.
+I am the Co-Founder & CTO at **Finnox Innovation**, based in Shenzhen, China, where I lead the research and development of multimodal AI systems for human emotion understanding.
 
 My research interests lie at the intersection of multimodal learning, affective computing, and human-centered artificial intelligence.
 
@@ -14,7 +14,7 @@ My research interests lie at the intersection of multimodal learning, affective 
 
 ### Experience
 
-- **Finnox Innovation** — CTO & Lead Developer
+- **Finnox Innovation** — Co-Founder & CTO
   - Multimodal large language models and emotion reasoning
   - Affective computing and human-computer interaction
   - Contactless physiological sensing using FMCW radar
